@@ -9,7 +9,6 @@ The project is divided into two main directories:
 ### 1. data/ (Datasets)
 Contains the raw and processed Excel files for each step of the analysis:
 
-* `data.xlsx`: The original raw database containing bibliometric variables and all global indicators (health, economy, agriculture, etc.) at the publication/country level.
 * `step_1_region_global_health.xlsx`: Aggregated results for Step 1. Contains the output of simple regression models evaluating the associations between publications and indicators across different WHO regions.
 * `step_2_region_global_health.xlsx`: Aggregated results for Step 2. Contains the output of Mixed-Effects Models, where "region" is used as a random effect to capture regional variance.
 * `step_3_region_global_health.xlsx`: Aggregated results for Step 3. Includes interactions and moderation analyses (e.g., simple slopes at the 25th and 75th percentiles) to understand how the effect of food security publications changes based on certain covariates.
